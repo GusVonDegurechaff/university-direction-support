@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выбор направления обучения</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <h1>Информационная система поддержки решений выбора направления обучения</h1>
+    <p>Введите результаты экзаменов и выберите интересы — система сформирует рекомендации.</p>
+</header>
+
+<main class="container">
+    <section class="card">
+        <h2>Результаты экзаменов</h2>
+        <div class="grid">
+            <label>Математика
+                <input type="number" id="mathematics" min="0" max="100" value="70">
+            </label>
+            <label>Русский язык
+                <input type="number" id="russian" min="0" max="100" value="70">
+            </label>
+            <label>Информатика
+                <input type="number" id="informatics" min="0" max="100" value="70">
+            </label>
+            <label>Обществознание
+                <input type="number" id="social" min="0" max="100" value="60">
+            </label>
+            <label>Иностранный язык
+                <input type="number" id="foreign" min="0" max="100" value="60">
+            </label>
+            <label>История
+                <input type="number" id="history" min="0" max="100" value="60">
+            </label>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Интересы</h2>
+        <div class="checks">
+            <label><input type="checkbox" class="interest" value="programming"> Программирование</label>
+            <label><input type="checkbox" class="interest" value="data"> Работа с данными</label>
+            <label><input type="checkbox" class="interest" value="economics"> Экономика и финансы</label>
+            <label><input type="checkbox" class="interest" value="law"> Право</label>
+            <label><input type="checkbox" class="interest" value="design"> Дизайн</label>
+            <label><input type="checkbox" class="interest" value="management"> Менеджмент</label>
+        </div>
+    </section>
+
+    <button id="calcBtn" class="btn" type="button">Получить рекомендации</button>
+
+    <section id="results" class="card hidden"></section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
